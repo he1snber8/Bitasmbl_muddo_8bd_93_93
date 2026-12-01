@@ -1,0 +1,36 @@
+{
+  "branch": "bitasmbl/evaluations/591ac8c3-ea26-4bc7-aa84-b55fdcab0691-01/12/2026-916-10/3",
+  "projectApplicationId": 93,
+  "projectApplicationLinkedRepoId": 93,
+  "files": [
+    {
+      "file": "backend/src/models/model.ts",
+      "requirementId": 916,
+      "fileActivity": {
+        "editEvents": 6,
+        "activeDurationSec": 83,
+        "idleBreaks": 2,
+        "editIntervals": {
+          "averageSec": 182.16666666666669,
+          "medianSec": 62,
+          "rapidEdits": 1,
+          "pauses": 2,
+          "longPauses": 0
+        },
+        "diffStats": {
+          "linesAdded": 11,
+          "linesDeleted": 5
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "f6c7bbc482f79bbc81efb76b0731448167ee19c7",
+        "mode": "100644",
+        "type": "blob"
+      }
+    }
+  ]
+}
