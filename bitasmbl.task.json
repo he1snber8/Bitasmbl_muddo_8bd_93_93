@@ -1,0 +1,65 @@
+{
+  "branch": "bitasmbl/evaluations/75fd7ed0-de17-4eef-8946-d5a14575a7d9-02/12/2026-project-evaluation-Bitasmbl_muddo_8bd_93_93",
+  "projectApplicationId": 93,
+  "projectApplicationLinkedRepoId": 93,
+  "files": [
+    {
+      "file": "backend/src/models/model.ts",
+      "requirementId": 916,
+      "fileActivity": {
+        "editEvents": 8,
+        "activeDurationSec": 131,
+        "idleBreaks": 3,
+        "editIntervals": {
+          "averageSec": 10813.25,
+          "medianSec": 85365,
+          "rapidEdits": 1,
+          "pauses": 3,
+          "longPauses": 1
+        },
+        "diffStats": {
+          "linesAdded": 30,
+          "linesDeleted": 5
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "f6c7bbc482f79bbc81efb76b0731448167ee19c7",
+        "mode": "100644",
+        "type": "blob"
+      }
+    },
+    {
+      "file": "backend/src/models/model2.ts",
+      "requirementId": 916,
+      "fileActivity": {
+        "editEvents": 2,
+        "activeDurationSec": 0,
+        "idleBreaks": 1,
+        "editIntervals": {
+          "averageSec": 2207.5,
+          "medianSec": 4415,
+          "rapidEdits": 0,
+          "pauses": 1,
+          "longPauses": 1
+        },
+        "diffStats": {
+          "linesAdded": 7,
+          "linesDeleted": 1
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "e9274e7f09f0005b9c03b3fe5055ca845c16eb9e",
+        "mode": "100644",
+        "type": "blob"
+      }
+    }
+  ]
+}
